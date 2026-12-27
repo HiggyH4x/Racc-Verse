@@ -15,6 +15,7 @@ The cross-project workspace for **RaccLabs**, **RaccWorks R&D**, and the wider R
 | [RaccHF Skeleton](projects/racchf/README.md) | Low-cost modular HF data-radio experimentation | R&D |
 | [OpSecOS](projects/opsecos/README.md) | Portable defensive network and field-analysis workstation | R&D |
 | [FPV and flight systems](projects/flight-systems/README.md) | Multirotor and fixed-wing experimentation | R&D |
+| [Rover research](projects/rover/README.md) | Mobile robotics and field-response concept research | R&D |
 | [Fabrication](projects/fabrication/README.md) | 3D printing, enclosures, fixtures, and prototyping | Active |
 | [RF and SDR lab](projects/rf-sdr/README.md) | Radio reception, test equipment, and RF education | R&D |
 | [Homelab and infrastructure](projects/infrastructure/README.md) | Self-hosting and network infrastructure | R&D |
@@ -23,6 +24,7 @@ The cross-project workspace for **RaccLabs**, **RaccWorks R&D**, and the wider R
 
 ## Getting started
 
+- Read the recovered [RaccBible v2](projects/raccoon-planet/canon/RaccBible_v2.md) and [Cultural Systems](projects/raccoon-planet/canon/RaccBible_Culture.md).
 - Read [PROJECT_INDEX.md](PROJECT_INDEX.md) for project ownership boundaries and cross-references.
 - Development assistants should read [AGENTS.md](AGENTS.md) before editing.
 - Review [docs/PUBLICATION_POLICY.md](docs/PUBLICATION_POLICY.md) before adding assets or technical material.
