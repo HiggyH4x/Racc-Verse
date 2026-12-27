@@ -1,0 +1,23 @@
+# Local/private material
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.kdbx
+secrets/
+private/
+*.img
+*.img.xz
+*.img.zip
+*.img.xz.part-*
+*.img.zip.part-*
+*.iso
+*.vmdk
+*.log
+.cache/
+__pycache__/
+node_modules/
+.venv/
+.DS_Store
