@@ -1,0 +1,76 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg"
+     xmlns:xlink="http://www.w3.org/1999/xlink"
+     width="180" height="180" viewBox="0 0 180 180"
+     version="1.2">
+  <title>RaccLabs Big Raccs</title>
+  <desc>Neon cyan and magenta raccoon mascot emblem on a dark circular field.</desc>
+  <defs>
+    <linearGradient id="fur" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#ffffff"/>
+      <stop offset="1" stop-color="#aebbd0"/>
+    </linearGradient>
+    <linearGradient id="visor" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#00eaff"/>
+      <stop offset=".52" stop-color="#147bff"/>
+      <stop offset="1" stop-color="#ff20cf"/>
+    </linearGradient>
+    <style>
+      .cyan{stroke:#00dfff}
+      .pink{stroke:#ff20cf}
+      .line{fill:none;stroke-linecap:round;stroke-linejoin:round}
+    </style>
+  </defs>
+
+  <circle cx="90" cy="90" r="86" fill="#050812"/>
+  <circle cx="90" cy="90" r="82" fill="none" stroke="#00dfff" stroke-width="2.5"/>
+  <circle cx="90" cy="90" r="76" fill="none" stroke="#ff20cf" stroke-width="1.4" stroke-dasharray="34 8 15 8"/>
+
+  <!-- ears and head silhouette -->
+  <path d="M39 72 L31 31 Q30 23 39 28 L67 49
+           Q90 39 113 49 L141 28 Q150 23 149 32 L141 73
+           Q153 91 143 119 Q132 151 90 157 Q48 151 37 119 Q27 91 39 72Z"
+        fill="#111a2a" stroke="#00dfff" stroke-width="3" stroke-linejoin="round"/>
+  <path d="M42 64 L39 37 L62 55 Q51 57 42 64Z" fill="#dce5f2"/>
+  <path d="M138 64 L141 37 L118 55 Q129 57 138 64Z" fill="#dce5f2"/>
+  <path d="M45 73 Q64 54 90 55 Q116 54 135 73
+           Q146 91 136 119 Q123 145 90 149 Q57 145 44 119 Q34 91 45 73Z"
+        fill="url(#fur)"/>
+
+  <!-- dark raccoon mask -->
+  <path d="M39 91 Q56 69 78 79 Q90 86 90 96
+           Q90 86 102 79 Q124 69 141 91
+           Q132 117 108 119 Q95 118 90 108
+           Q85 118 72 119 Q48 117 39 91Z"
+        fill="#101522" stroke="#050812" stroke-width="2"/>
+  <path d="M52 91 Q64 81 79 88 Q85 92 84 101
+           Q69 107 57 99Z" fill="#ffffff"/>
+  <path d="M128 91 Q116 81 101 88 Q95 92 96 101
+           Q111 107 123 99Z" fill="#ffffff"/>
+  <ellipse cx="70" cy="95" rx="4.2" ry="5.5" fill="#00eaff"/>
+  <ellipse cx="110" cy="95" rx="4.2" ry="5.5" fill="#00eaff"/>
+  <circle cx="71" cy="94" r="1.5" fill="#ffffff"/>
+  <circle cx="111" cy="94" r="1.5" fill="#ffffff"/>
+
+  <!-- muzzle and nose -->
+  <path d="M68 112 Q79 104 90 110 Q101 104 112 112
+           Q108 128 90 130 Q72 128 68 112Z" fill="#f5f7fb"/>
+  <path d="M83 111 Q90 105 97 111 Q96 117 90 118 Q84 117 83 111Z" fill="#050812"/>
+  <path d="M90 118 Q89 126 80 126 M90 118 Q91 126 100 126"
+        class="line" stroke="#263248" stroke-width="1.8"/>
+  <path d="M64 119 Q72 124 79 122 M116 119 Q108 124 101 122"
+        class="line" stroke="#7d8ba1" stroke-width="1.2"/>
+
+  <!-- compact tech visor -->
+  <path d="M49 69 Q90 51 131 69 L126 82 Q90 68 54 82Z"
+        fill="#081322" stroke="#00dfff" stroke-width="2"/>
+  <path d="M57 70 Q90 59 123 70 L120 76 Q90 66 60 76Z" fill="url(#visor)"/>
+  <path d="M90 63 L90 75" stroke="#ffffff" stroke-width="1.4" opacity=".85"/>
+
+  <!-- lower wordmark tab -->
+  <path d="M38 143 Q90 151 142 143 L137 163 Q90 170 43 163Z"
+        fill="#050812" stroke="#00dfff" stroke-width="2"/>
+  <text x="90" y="158" text-anchor="middle"
+        font-family="Arial, Helvetica, sans-serif" font-size="10.5"
+        font-weight="700" letter-spacing=".35" fill="#ffffff">RACC<tspan fill="#ff20cf">LABS SHOP</tspan></text>
+</svg>

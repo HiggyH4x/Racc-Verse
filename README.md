@@ -24,6 +24,8 @@ The cross-project workspace for **RaccLabs**, **RaccWorks R&D**, and the wider R
 
 ## Getting started
 
+- Browse the [Concept Art gallery](assets/concept-art/README.md), including all 61 recovered original visual assets.
+
 - Read the recovered [RaccBible v2](projects/raccoon-planet/canon/RaccBible_v2.md) and [Cultural Systems](projects/raccoon-planet/canon/RaccBible_Culture.md).
 - Read [PROJECT_INDEX.md](PROJECT_INDEX.md) for project ownership boundaries and cross-references.
 - Development assistants should read [AGENTS.md](AGENTS.md) before editing.
